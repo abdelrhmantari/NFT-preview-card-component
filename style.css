@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Figtree:ital,wght@0,300..900;1,300..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Young+Serif&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Outfit";
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    background-color: hsl(217, 54%, 11%);
+    color: hsl(215, 51%, 70%);
+}
+
+.card{
+    max-width: 300px;
+    background-color: hsl(216, 50%, 16%);
+    padding: 20px;
+    margin-top: 60px;
+    border-radius: 15px;
+    margin-bottom: 180px;
+    box-shadow: 0 2rem 4rem rgba(0, 0, 0, 0.2);
+
+}
+.card .image{
+    position: relative;
+    margin-bottom: 10px;
+}
+
+.card .image .equilibrium{
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+}
+
+.image div{
+    position: absolute;
+    background-color: hsl(178, 100%, 50%);
+    top: 0;
+    width: 100%;
+    height: 99%;
+    opacity: 0;
+    transition: 0.5s;
+
+}
+.image div img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+
+}
+.image div:hover{
+   opacity: 1;
+   cursor: pointer;
+   border-radius: 10px;
+
+}
+ 
+.card .main-content .price-days{
+    justify-content: space-between;
+    padding: 10px 0 15px;
+    border-bottom: 1px solid hsl(215, 32%, 27%) ;
+    margin: 10px 0 15px ;
+
+}
+
+.card .main-content .price-days div:first-child{
+    color: hsl(178, 100%, 50%);
+}
+
+.card .main-content .avatar img{
+    max-width: 30px;
+    margin-right: 15px;
+    border: 2px solid white;
+    border-radius: 50%;
+
+}
+.card .main-content .avatar span,
+.card .main-content h2{
+    color: white;
+    transition: 0.5s;
+}
+.card .main-content .avatar span:hover,
+.card .main-content h2:hover{
+    color: hsl(178, 100%, 50%);
+    cursor: pointer;
+}
+
+
+/*classes*/
+.flex-items{
+    display: flex;
+    align-items: center;
+}
+
+
+
+.icon{
+  margin-right: 5px;
+}
+
+
+
+.attribution{
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+}
